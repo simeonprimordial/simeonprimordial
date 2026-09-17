@@ -33,7 +33,7 @@
 
 I'm **Simeon Siaka**, a cloud infrastructure and DevOps practitioner building toward platform engineering and cloud security.
 
-My GitHub is a record of that progression — from individual AWS services and Linux administration to infrastructure as code, automated delivery, production-oriented application architectures, disaster recovery, and security-hardened Kubernetes platforms.
+My GitHub is a record of that progression from individual AWS services and Linux administration to infrastructure as code, automated delivery, production-oriented application architectures, disaster recovery, and security-hardened Kubernetes platforms.
 
 I focus on engineering systems that are:
 
