@@ -9,6 +9,9 @@
   <a href="https://www.linkedin.com/in/simeon-siaka-8a8367312/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://simeonprimordial.github.io/SimeonOnTheCloudSpace/">
+    <img src="https://img.shields.io/badge/Portfolio-1F2937?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://github.com/simeonprimordial/certifications">
     <img src="https://img.shields.io/badge/Certifications-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="Certifications" />
   </a>
