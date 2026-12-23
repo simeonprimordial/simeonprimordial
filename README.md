@@ -26,12 +26,3 @@ I'm **Simeon Siaka** (B.Sc. Physics). My work, hands-on projects, and skill deve
 | **Infrastructure** | Resilient systems, automation, and production operations | — |
 | **Cloud** | Cloud architecture, scalable workloads, and automated delivery | **[AWS 80 Projects Challenge](https://github.com/simeonprimordial/AWS80ProjectsChallenge)** — Hands-on AWS portfolio (10 completed builds, Project 11 in progress) spanning VPC networking, high availability, serverless, containers, and CI/CD. |
 | **Security** | Hardening, defense in depth, and securing infrastructure end-to-end | — |
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=simeonprimordial&show_icons=true&theme=tokyonight&hide_border=true" alt="Simeon's GitHub stats" height="170" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=simeonprimordial&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170" />
-</p>
